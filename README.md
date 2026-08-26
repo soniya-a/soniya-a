@@ -1,9 +1,9 @@
 <div align="center">
 
-<!-- CUSTOM UPLOADED CYBERPUNK BANNER (Upload header-banner.png to your repo) -->
-<img src="./header-banner.png" width="100%" alt="Soniya J Banner" onerror="this.onerror=null; this.src='https://capsule-render.vercel.app/api?type=rect&color=0:0B0C10,30:1F1A3A,70:3B185F,100:00F2FE&text=SONIYA%20J&fontSize=70&fontColor=ffffff&fontAlignY=45&height=180&desc=AI%20%7C%20GENERATIVE%20AI%20%7C%20COMPUTER%20VISION&descSize=16&descAlignY=72&descAlign=50&descColor=00F2FE'" />
+<!-- HEADER BANNER (Uses your uploaded header-banner.png) -->
+<img src="./header-banner.png" width="100%" alt="Soniya J Header" />
 
-<br/>
+<br/><br/>
 
 <!-- CONNECT WITH ME -->
 <p align="center">
@@ -74,14 +74,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4>🛡️ GitVulnScan AI — Repository Security Platform</h4>
+      <p>AI-powered vulnerability scanner integrating FastAPI, OWASP checks, and Gemini API for intelligent code vulnerability remediation.</p>
+      <p><b>Tech Stack:</b> <code>FastAPI</code> <code>Python</code> <code>Next.js</code> <code>TypeScript</code></p>
+    </td>
+    <td width="50%" valign="top">
       <h4>🏥 Arogya Medico — Clinical AI Platform</h4>
       <p>Healthcare diagnostic system integrating real-time computer vision inference and Clinical RAG pipelines for medical document querying.</p>
       <p><b>Tech Stack:</b> <code>Python</code> <code>Streamlit</code> <code>OpenCV</code> <code>LangChain</code> <code>Firebase</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎯 AI Coder Analyzer — Real-time CV Suite</h4>
-      <p>Computer vision telemetry engine leveraging high-fps facial mesh analysis to monitor gaze and focus during coding sessions.</p>
-      <p><b>Tech Stack:</b> <code>Python</code> <code>Flask</code> <code>OpenCV</code> <code>MediaPipe</code> <code>NumPy</code></p>
     </td>
   </tr>
 </table>
@@ -93,8 +93,13 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=soniya-a&show_icons=true&theme=tokyonight&bg_color=0D1117&border_color=00F2FE&title_color=00F2FE&icon_color=6366F1&text_color=c9d1d9" height="160" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soniya-a&layout=compact&theme=tokyonight&bg_color=0D1117&border_color=00F2FE&title_color=00F2FE&text_color=c9d1d9" height="160" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=soniya-a&show_icons=true&theme=tokyonight&border_color=00F2FE&title_color=00F2FE&icon_color=6366F1&text_color=c9d1d9&bg_color=0D1117" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=soniya-a&layout=compact&theme=tokyonight&border_color=00F2FE&title_color=00F2FE&text_color=c9d1d9&bg_color=0D1117" height="160" alt="Top Languages" />
+</p>
+
+<!-- STREAK STATS -->
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=soniya-a&theme=tokyonight&background=0D1117&border=00F2FE&stroke=00F2FE&ring=6366F1&fire=00F2FE&currStreakLabel=00F2FE" height="160" alt="GitHub Streak" />
 </p>
 
 </div>
